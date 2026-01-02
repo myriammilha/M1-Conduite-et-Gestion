@@ -1,0 +1,31 @@
+```
+Voici un résumé structuré pour chaque phase du projet de digitalisation d'une pâtisserie pour une présentation orale de 15 minutes, respectant les détails et les objectifs décrits dans votre rapport :
+
+### Introduction
+Le projet vise à digitaliser les services d'une pâtisserie universitaire, en développant un site web et une application mobile pour améliorer l'accès aux services alimentaires pour les étudiants et le personnel universitaire. L'initiative répond à la nécessité de réduire les files d'attente, d'optimiser le processus de commande et de livraison, et de renforcer la communauté universitaire en offrant un service exclusif et sécurisé.
+
+### Phase de Préparation / Cadrage
+#### Étude de Faisabilité
+Avec un budget de 202 000 euros, cette phase initiale a évalué la faisabilité technique et financière du projet. Les technologies sélectionnées incluent HTML, CSS, JavaScript, AJAX, Bootstrap, et PHP, choisies pour leur efficacité et adaptabilité. Cette phase a également défini les besoins spécifiques et les objectifs, préparant le terrain pour un lancement efficace du projet.
+
+#### Définition des Objectifs et des Livrables
+Les objectifs principaux incluent le développement d'une plateforme web et mobile, la réduction des temps d'attente, et la garantie d'une expérience utilisateur sécurisée et fluide. Les livrables comprennent un site web responsive, une base de données sécurisée, un système de vérification de l'identité universitaire, et une application mobile pour iOS et Android.
+
+#### Planification Initiale
+Le projet est organisé en quatre phases majeures, du cadrage à la clôture, alignées sur la rentrée universitaire pour maximiser l'impact. Chaque phase comprend des activités spécifiques telles que la définition des exigences, la conception de l'interface utilisateur, le développement de l'application, et les tests internes, assurant une gestion rigoureuse et une mise en œuvre efficace.
+
+### Phase de Conception et Analyse
+Cette phase comprend la création de maquettes et la modélisation UML pour spécifier les exigences et analyser le domaine. L'élaboration des exigences fonctionnelles et non fonctionnelles a guidé le développement, en s'assurant que la plateforme répond aux besoins des utilisateurs tout en maintenant des standards élevés de performance, sécurité, et usabilité.
+
+### Phase de Réalisation
+Le développement s'est concentré sur la création d'une interface utilisateur engageante et l'intégration de systèmes de gestion des commandes et de paiement à la livraison. Cette phase a inclus des tests intensifs pour garantir la fonctionnalité et l'efficacité de la plateforme avant son déploiement final.
+
+### Phase de Clôture
+La phase finale a vérifié la conformité des livrables avec les attentes, évalué les résultats du projet par rapport aux objectifs initiaux, et préparé le lancement officiel. Les tests de sécurité et de réactivité ont assuré que la plateforme était prête pour une utilisation réelle, optimisant ainsi l'expérience utilisateur à grande échelle.
+
+### Conclusion
+Le projet de digitalisation a significativement amélioré l'efficacité des services de restauration rapide sur le campus, répondu aux attentes modernes des utilisateurs, et posé les bases pour de futures initiatives numériques. Les leçons apprises et les succès obtenus démontrent l'impact positif de l'intégration des solutions numériques dans les services traditionnels.
+
+Cette présentation couvre de manière complète et détaillée chaque phase du projet, permettant une compréhension claire des objectifs, des activités, et des résultats obtenus, idéale pour une présentation orale de 15 minutes.
+
+```
